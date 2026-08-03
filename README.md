@@ -4,7 +4,7 @@
 
 Instead of juggling five different tools for planning, scholarships, activities, and AI help, ScholarAI combines everything students need into a single dashboard.
 
-🔗 [Live demo](#) &nbsp;·&nbsp; Built by [Tina](https://github.com/ajthecool17-sys)
+🔗 [Live demo](#) &nbsp;·&nbsp; Built by [Arjun](https://github.com/ajthecool17-sys)
 
 ---
 
