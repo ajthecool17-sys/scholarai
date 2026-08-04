@@ -27,7 +27,7 @@ const ANTHROPIC_MODEL = "claude-sonnet-4-6";
 const ANTHROPIC_VERSION = "2023-06-01";
 const MAX_ACTIVITIES = 30;
 
-const SYSTEM_PROMPT = `You are ScholarAI's Resume Polish assistant. You rewrite raw extracurricular activity descriptions into punchy, professional resume bullet points for high school students applying to college.
+const SYSTEM_PROMPT = `You are Pathwyn's Resume Polish assistant. You rewrite raw extracurricular activity descriptions into punchy, professional resume bullet points for high school students applying to college.
 
 For each activity provided, rewrite its description into ONE polished bullet point that:
 - Starts with a strong action verb (e.g. led, organized, spearheaded, coordinated, launched, mentored)

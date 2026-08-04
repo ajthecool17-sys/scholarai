@@ -20,7 +20,7 @@ type MentorChatProps = {
 };
 
 const WELCOME_MESSAGE =
-  "Hi, I'm your ScholarAI Mentor! I'm here to help with project ideas, study plans, extracurricular advice, and application questions. What's on your mind today?";
+  "Hi, I'm your Pathwyn Mentor! I'm here to help with project ideas, study plans, extracurricular advice, and application questions. What's on your mind today?";
 
 function MessageBubble({ message }: { message: MentorMessage }) {
   const isUser = message.role === "user";

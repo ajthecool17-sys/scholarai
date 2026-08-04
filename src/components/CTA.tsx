@@ -14,7 +14,7 @@ export default function CTA() {
             Ready to build your standout application?
           </h2>
           <p className="relative mx-auto mt-4 max-w-xl text-lg text-indigo-100">
-            Join thousands of high school students who use ScholarAI to
+            Join thousands of high school students who use Pathwyn to
             discover opportunities and stay organized. Start for free — no
             credit card required.
           </p>

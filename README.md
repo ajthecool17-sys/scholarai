@@ -1,8 +1,8 @@
-# ScholarAI
+# Pathwyn
 
 **An AI-powered platform helping high school students discover opportunities, stay organized, and build stronger college applications — all in one place.**
 
-Instead of juggling five different tools for planning, scholarships, activities, and AI help, ScholarAI combines everything students need into a single dashboard.
+Instead of juggling five different tools for planning, scholarships, activities, and AI help, Pathwyn combines everything students need into a single dashboard.
 
 🔗 [Live demo](#) &nbsp;·&nbsp; Built by [Arjun](https://github.com/ajthecool17-sys)
 
@@ -10,7 +10,7 @@ Instead of juggling five different tools for planning, scholarships, activities,
 
 ## The problem
 
-High school students trying to build a strong college application typically end up spread across a pile of disconnected tools: a calendar app for deadlines, a notes app for homework, a spreadsheet for extracurriculars, a separate site for scholarship search, and a resume builder that doesn't know about any of it. ScholarAI puts all of it in one authenticated, personal dashboard.
+High school students trying to build a strong college application typically end up spread across a pile of disconnected tools: a calendar app for deadlines, a notes app for homework, a spreadsheet for extracurriculars, a separate site for scholarship search, and a resume builder that doesn't know about any of it. Pathwyn puts all of it in one authenticated, personal dashboard.
 
 ## Features
 

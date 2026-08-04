@@ -21,7 +21,7 @@ const ANTHROPIC_MODEL = "claude-sonnet-4-6";
 const ANTHROPIC_VERSION = "2023-06-01";
 const TARGET_DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
-const SYSTEM_PROMPT = `You are ScholarAI's Goal Roadmap assistant. You help high school students break down a goal into a clear, actionable, step-by-step roadmap.
+const SYSTEM_PROMPT = `You are Pathwyn's Goal Roadmap assistant. You help high school students break down a goal into a clear, actionable, step-by-step roadmap.
 
 Given a student's goal (and an optional target date), respond with ONLY a valid JSON array (no markdown code fences, no commentary, no surrounding text) of 4 to 8 steps that guide the student from where they are now to achieving the goal. Each element must be an object with exactly these fields:
 - "title": a short, specific step name (string)

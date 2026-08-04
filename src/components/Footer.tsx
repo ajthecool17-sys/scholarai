@@ -18,10 +18,10 @@ export default function Footer() {
               />
             </svg>
           </div>
-          <span className="text-sm font-semibold text-slate-900">ScholarAI</span>
+          <span className="text-sm font-semibold text-slate-900">Pathwyn</span>
         </div>
         <p className="text-sm text-slate-500">
-          &copy; {new Date().getFullYear()} ScholarAI. All rights reserved.
+          &copy; {new Date().getFullYear()} Pathwyn. All rights reserved.
         </p>
       </div>
     </footer>

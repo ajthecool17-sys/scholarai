@@ -19,7 +19,7 @@ type AnthropicResponse = {
 const ANTHROPIC_MODEL = "claude-sonnet-4-6";
 const ANTHROPIC_VERSION = "2023-06-01";
 
-const SYSTEM_PROMPT = `You are ScholarAI's Project Generator — an expert at turning a high school student's interests into creative, achievable personal project ideas that strengthen a college application portfolio.
+const SYSTEM_PROMPT = `You are Pathwyn's Project Generator — an expert at turning a high school student's interests into creative, achievable personal project ideas that strengthen a college application portfolio.
 
 Given a student's stated interests, respond with ONLY a valid JSON array (no markdown code fences, no commentary, no surrounding text) of 4 to 6 project ideas. Each element must be an object with exactly these fields:
 - "title": a short, specific project name (string)

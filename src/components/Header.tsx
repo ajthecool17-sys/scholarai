@@ -31,7 +31,7 @@ export default function Header({ variant = "logged-out", onLogout }: HeaderProps
             </svg>
           </div>
           <span className="text-lg font-semibold tracking-tight text-slate-900">
-            ScholarAI
+            Pathwyn
           </span>
         </Link>
 

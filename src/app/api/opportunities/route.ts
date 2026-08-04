@@ -27,7 +27,7 @@ const ANTHROPIC_VERSION = "2023-06-01";
 const VALID_GRADES = [9, 10, 11, 12];
 const VALID_TYPES: OpportunityType[] = ["summer_program", "competition", "scholarship", "volunteer"];
 
-const SYSTEM_PROMPT = `You are ScholarAI's Opportunity Finder — an expert at matching high school students with summer programs, competitions, scholarships, and volunteer opportunities based on their grade, interests, and career goals.
+const SYSTEM_PROMPT = `You are Pathwyn's Opportunity Finder — an expert at matching high school students with summer programs, competitions, scholarships, and volunteer opportunities based on their grade, interests, and career goals.
 
 Given a student's details, respond with ONLY a valid JSON array (no markdown code fences, no commentary, no surrounding text) of 6 to 10 opportunities. Each element must be an object with exactly these fields:
 - "title": a short, specific opportunity name (string)

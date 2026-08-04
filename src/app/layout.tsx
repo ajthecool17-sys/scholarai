@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ScholarAI — Your AI-Powered College Mentor",
+  title: "Pathwyn — Your AI-Powered College Mentor",
   description:
-    "ScholarAI helps high school students discover opportunities, stay organized, and build standout college applications with a personal AI mentor.",
+    "Pathwyn helps high school students discover opportunities, stay organized, and build standout college applications with a personal AI mentor.",
 };
 
 export default function RootLayout({

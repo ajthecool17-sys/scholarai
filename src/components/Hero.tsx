@@ -18,7 +18,7 @@ export default function Hero() {
         </h1>
 
         <p className="animate-fade-in-up animation-delay-200 mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-slate-600 md:text-xl">
-          ScholarAI helps students discover opportunities, stay organized, and
+          Pathwyn helps students discover opportunities, stay organized, and
           build standout applications — all with a personal AI mentor guiding
           every step toward college and beyond.
         </p>
@@ -64,7 +64,7 @@ export default function Hero() {
               programs for a student interested in biology
             </p>
             <p className="mt-3 font-mono text-sm text-slate-700">
-              <span className="text-violet-600">ScholarAI:</span> Found 12
+              <span className="text-violet-600">Pathwyn:</span> Found 12
               matching summer programs, competitions, and scholarships. Here&apos;s
               a personalized plan to strengthen your application, plus
               deadlines added to your calendar...

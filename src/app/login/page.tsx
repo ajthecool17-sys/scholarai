@@ -72,7 +72,7 @@ export default function LoginPage() {
         <div className="mx-auto w-full max-w-md rounded-3xl border border-slate-200 bg-white p-6 shadow-xl shadow-slate-200/60 sm:p-8">
           <p className="text-sm font-medium text-indigo-600">Welcome back</p>
         <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900">
-          Log in to ScholarAI
+          Log in to Pathwyn
         </h1>
         <p className="mt-3 text-sm text-slate-600">
           New here?{" "}

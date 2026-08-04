@@ -130,7 +130,7 @@ export default function Features() {
             Everything you need to build a standout application
           </h2>
           <p className="mt-4 text-lg text-slate-600">
-            From finding opportunities to submitting applications, ScholarAI
+            From finding opportunities to submitting applications, Pathwyn
             streamlines every step of your journey to college.
           </p>
         </div>
