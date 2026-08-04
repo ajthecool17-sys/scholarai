@@ -9,14 +9,6 @@ export default function Hero() {
       </div>
 
       <div className="mx-auto max-w-6xl px-6 text-center">
-        <div className="animate-fade-in-up mb-6 inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-4 py-1.5 text-sm font-medium text-indigo-700">
-          <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-indigo-400 opacity-75" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-indigo-500" />
-          </span>
-          Now in public beta
-        </div>
-
         <h1 className="animate-fade-in-up animation-delay-100 mx-auto max-w-4xl text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl md:text-6xl">
           Discover opportunities with{" "}
           <span className="bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent">
