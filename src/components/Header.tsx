@@ -53,12 +53,6 @@ export default function Header({ variant = "logged-out", onLogout }: HeaderProps
               >
                 Features
               </a>
-              <a
-                href="#pricing"
-                className="text-sm font-medium text-slate-600 transition-colors hover:text-indigo-600"
-              >
-                Pricing
-              </a>
               <Link
                 href="/login"
                 className="text-sm font-medium text-slate-600 transition-colors hover:text-indigo-600"
@@ -102,13 +96,6 @@ export default function Header({ variant = "logged-out", onLogout }: HeaderProps
             className="rounded-lg px-3 py-3 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-indigo-600"
           >
             Features
-          </a>
-          <a
-            href="#pricing"
-            onClick={() => setIsMenuOpen(false)}
-            className="rounded-lg px-3 py-3 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-50 hover:text-indigo-600"
-          >
-            Pricing
           </a>
           <Link
             href="/login"
