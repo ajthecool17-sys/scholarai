@@ -1,8 +1,8 @@
 const features = [
   {
-    title: "Smart Literature Search",
+    title: "Opportunity Discovery",
     description:
-      "Search across millions of academic papers with semantic understanding. Find relevant research even when keywords don't match exactly.",
+      "Find summer programs, competitions, scholarships, and volunteer opportunities tailored to your interests and grade level.",
     icon: (
       <svg
         className="h-6 w-6"
@@ -20,9 +20,9 @@ const features = [
     ),
   },
   {
-    title: "AI Summaries",
+    title: "AI Mentor",
     description:
-      "Get concise, accurate summaries of papers and entire research topics. Understand key findings in minutes, not hours.",
+      "Get personalized guidance from an AI mentor that helps you plan your path to college and beyond, every step of the way.",
     icon: (
       <svg
         className="h-6 w-6"
@@ -40,9 +40,9 @@ const features = [
     ),
   },
   {
-    title: "Citation Management",
+    title: "Resume Builder",
     description:
-      "Generate perfectly formatted citations in APA, MLA, Chicago, and more. Export bibliographies with one click.",
+      "Turn your activities and achievements into a polished resume that highlights what makes your application stand out.",
     icon: (
       <svg
         className="h-6 w-6"
@@ -60,9 +60,9 @@ const features = [
     ),
   },
   {
-    title: "Research Notebooks",
+    title: "Task Manager",
     description:
-      "Organize your findings, annotations, and insights in collaborative notebooks. Keep your research workflow in one place.",
+      "Keep track of applications, essays, and to-dos in one organized task manager built for busy students.",
     icon: (
       <svg
         className="h-6 w-6"
@@ -80,9 +80,9 @@ const features = [
     ),
   },
   {
-    title: "Collaborative Reviews",
+    title: "Calendar & Deadlines",
     description:
-      "Share literature reviews with your team. Comment, highlight, and build on each other's research in real time.",
+      "Never miss a deadline. Track program dates, application due dates, and events all in one shared calendar.",
     icon: (
       <svg
         className="h-6 w-6"
@@ -100,9 +100,9 @@ const features = [
     ),
   },
   {
-    title: "Plagiarism Checks",
+    title: "Activity Tracker",
     description:
-      "Ensure academic integrity with built-in originality checks. Compare your work against published literature automatically.",
+      "Log your extracurriculars, leadership roles, and achievements so you always know what's strengthening your application.",
     icon: (
       <svg
         className="h-6 w-6"
@@ -127,11 +127,11 @@ export default function Features() {
       <div className="mx-auto max-w-6xl px-6">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-            Everything you need for academic research
+            Everything you need to build a standout application
           </h2>
           <p className="mt-4 text-lg text-slate-600">
-            From discovery to publication, ScholarAI streamlines every step of
-            your research workflow.
+            From finding opportunities to submitting applications, ScholarAI
+            streamlines every step of your journey to college.
           </p>
         </div>
 

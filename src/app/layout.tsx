@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ScholarAI — Your AI-Powered Research Assistant",
+  title: "ScholarAI — Your AI-Powered College Mentor",
   description:
-    "Accelerate your academic research with AI-powered literature reviews, citation management, and intelligent insights.",
+    "ScholarAI helps high school students discover opportunities, stay organized, and build standout college applications with a personal AI mentor.",
 };
 
 export default function RootLayout({
