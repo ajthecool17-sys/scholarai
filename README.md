@@ -47,8 +47,8 @@ Every AI feature is rate-limited per user with a visible usage indicator, backed
 ## Running it locally
 
 ```bash
-git clone https://github.com/ajthecool17-sys/scholarai.git
-cd scholarai
+git clone https://github.com/ajthecool17-sys/pathwyn.git
+cd pathwyn
 npm install
 ```
 
