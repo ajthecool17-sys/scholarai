@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: "Pathwyn — Your AI-Powered College Mentor",
   description:
     "Pathwyn helps high school students discover opportunities, stay organized, and build standout college applications with a personal AI mentor.",
+  verification: {
+    google: "nCFiYlDZBE6LY4NWsxqloW5cJLmbe-26vEO5CKAe6tg",
+  },
 };
 
 export default function RootLayout({
