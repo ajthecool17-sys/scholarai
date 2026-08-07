@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { AI_USAGE_REFRESH_EVENT } from "@/utils/ai-usage-events";
 
-const WARNING_THRESHOLD = 15;
+const WARNING_THRESHOLD = 7;
 
 type UsageState = {
   count: number;

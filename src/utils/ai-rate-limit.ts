@@ -1,6 +1,6 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 
-export const DAILY_AI_REQUEST_LIMIT = 20;
+export const DAILY_AI_REQUEST_LIMIT = 10;
 
 export const AI_RATE_LIMIT_MESSAGE =
   "You've reached your daily limit for AI features. Please try again tomorrow.";
